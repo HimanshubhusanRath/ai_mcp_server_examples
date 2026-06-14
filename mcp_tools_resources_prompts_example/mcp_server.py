@@ -4,7 +4,7 @@ from datetime import datetime, timezone, timedelta
 
 from mcp.server.fastmcp import FastMCP
 
-from healthcare_mcp_poc.config import DEFAULT_PATIENT_ID, POSTGRES_DSN
+from mcp_tools_resources_prompts_example.config import DEFAULT_PATIENT_ID, POSTGRES_DSN
 
 try:
 	import psycopg

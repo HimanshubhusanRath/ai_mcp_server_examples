@@ -1,9 +1,9 @@
 import json
 from openai import OpenAI
 
-from healthcare_mcp_poc.base_llm_adapter import BaseLLMAdapter
-from healthcare_mcp_poc.config import OPENAI_API_KEY, MODEL_NAME
-from healthcare_mcp_poc.llm_dtos import LLMResponse, ToolCall
+from mcp_tools_resources_prompts_example.base_llm_adapter import BaseLLMAdapter
+from mcp_tools_resources_prompts_example.config import OPENAI_API_KEY, MODEL_NAME
+from mcp_tools_resources_prompts_example.llm_dtos import LLMResponse, ToolCall
 
 
 class OpenAIAdapter(BaseLLMAdapter):

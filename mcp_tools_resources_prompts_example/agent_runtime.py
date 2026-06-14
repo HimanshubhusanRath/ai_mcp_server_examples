@@ -1,8 +1,8 @@
 import asyncio
 import json
 
-from healthcare_mcp_poc.openai_adapter import OpenAIAdapter
-from healthcare_mcp_poc.mcp_client import MCPClient
+from mcp_tools_resources_prompts_example.openai_adapter import OpenAIAdapter
+from mcp_tools_resources_prompts_example.mcp_client import MCPClient
 
 
 class AgentRuntime:

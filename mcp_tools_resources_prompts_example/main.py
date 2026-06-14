@@ -2,11 +2,11 @@ import asyncio
 import sys
 from pathlib import Path
 
-# Support running `python main.py` from inside healthcare_mcp_poc/.
+# Support running `python main.py` from inside mcp_tools_resources_prompts_example/.
 if __package__ is None or __package__ == "":
     sys.path.append(str(Path(__file__).resolve().parent.parent))
 
-from healthcare_mcp_poc.agent_runtime import AgentRuntime
+from mcp_tools_resources_prompts_example.agent_runtime import AgentRuntime
 
 
 async def main():

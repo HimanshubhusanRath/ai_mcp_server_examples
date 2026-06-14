@@ -2,7 +2,7 @@ import asyncio
 from contextlib import AsyncExitStack
 from mcp import ClientSession
 from mcp.client.sse import sse_client
-from healthcare_mcp_poc.config import MCP_SERVER_URL
+from mcp_tools_resources_prompts_example.config import MCP_SERVER_URL
 
 def _build_sse_url(base_url: str | None) -> str:
     if not base_url:
