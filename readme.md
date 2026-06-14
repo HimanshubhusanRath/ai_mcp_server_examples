@@ -6,6 +6,7 @@ Each module focuses on a simple, practical implementation of an MCP server patte
 ## MCP Server Example Directories
 
 - [Simple MCP Server](simple_mcp_server/) - A minimal MCP server example with a simple agent runtime and OpenAI integration.
+- [MCP Healthcare Platform POC](healthcare_mcp_poc/) - A healthcare-focused MCP example with patient tools, resources, prompts, and optional PostgreSQL fallback.
 
 ## Notes
 
